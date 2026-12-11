@@ -19,7 +19,7 @@
     "@slack/web-api": "7.15.0",
     "@vercel/node": "5.7.12",
     "axios": "1.15.0",
-    "mongodb": "7.1.0"
+    "mongodb": "7.8.0"
   },
   "devDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "4.7.1",
